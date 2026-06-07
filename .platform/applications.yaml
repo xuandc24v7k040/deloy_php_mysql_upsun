@@ -1,0 +1,12 @@
+app:
+  type: php:8.3
+
+  web:
+    locations:
+      "/":
+        root: ""
+        passthru: "/index.php"
+
+  mounts:
+    "tmp":
+      source: local
